@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <div class="hero">
+
+        <h1>🎬 CineVerse</h1>
+
+        <p>Discover Movies, Ratings, Cast & More</p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="movieInput"
+                placeholder="Search Movies..."
+            >
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+            <button id="themeBtn">
+                🌙 Dark Mode
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Statistics -->
+        <div class="stats">
+
+            <div class="stat-card">
+                <h2>1000+</h2>
+                <p>Movies</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>⭐</h2>
+                <p>Favorites</p>
+            </div>
+
+            <div class="stat-card">
+                <h2>🎬</h2>
+                <p>Movie Details</p>
+            </div>
+
+        </div>
+
+        <!-- Movie Details -->
+        <div id="movieDetails"></div>
+
+        <!-- Search Results -->
+        <div id="movies"></div>
+
+        <!-- Favorites -->
+        <h2>⭐ Favorites</h2>
+        <div id="favorites"></div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Built using OMDb API</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
